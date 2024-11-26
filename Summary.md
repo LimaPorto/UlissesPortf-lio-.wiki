@@ -1,0 +1,1 @@
+I'm studying to become a resilient and innovative professional able to resolve any cybersecurity challenge.
